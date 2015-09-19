@@ -61,14 +61,14 @@ ACTION[Main]: LSystem Rule 'B', pos='(0,0,3)', dir='(0,0,1)'.
 ```
 The `LSystem.New` gets two new parameters. The frist `{ diag = "action", }` is the global [state](glossary#state). The second is the local [state](glossary#state).
 
-The global [state](glossary#state) has a field `diag` set to `action`. That field is evaluated by the dafault rule function [Diag](#diag), and used to decide wether it should log diagnostics or not. The passed value decides the stream to log to.
+The global [state](glossary#state) has a field `diag` set to `action`. That sets diagnostics to on (see [Diag](default-rule-functions#diag)).
 
 The local [state](glossary#state) has a `pos` and a `dir` field. `pos` is the current position. `dir` is the current direction. They are set to values from `Lib.Cardinal.C` which are the cardinal direction vectors.  
-Both fields are used by the dafault rule function [Move](#move). That function simply adds `dir` to `pos`. 
+Both fields are used by [Move](default-rule-functions#move). That function simply adds `dir` to `pos`. 
 
 The rules now use their [build function](glossary#build-function) paramter to `New`.  
-[Rule](glossary#rule) 'A' uses the default function [Move](#move) to advance `pos` every time the character 'A' is met in the current [axiom](glossary#axiom).  
-[Rule](glossary#rule) 'B' uses the default function [Diag](#diag) to produce the logged information. Note that [Move](#move) also produces a diag output. That is because all default function call [Diag](#diag) before actually doing their work. Also note that all [rules](glossary#rule) that are created without an explicit [build function](glossary#build-function) will also call [Diag](#diag). So `LSystem.Rule.New("A", LSystem.Rule.B.Diag)` and `LSystem.Rule.New("A")` produce exactly the same output.
+[Rule](glossary#rule) 'A' uses the default function [Move](default-rule-functions#move) to advance `pos` every time the character 'A' is met in the current [axiom](glossary#axiom).  
+[Rule](glossary#rule) 'B' uses the default function [Diag](default-rule-functions#diag) to produce the logged information. Note that [Move](default-rule-functions#move) also produces a diag output. That is because all default function call [Diag](default-rule-functions#diag) before actually doing their work. Also note that all [rules](glossary#rule) that are created without an explicit [build function](glossary#build-function) will also call [Diag](default-rule-functions#diag). So `LSystem.Rule.New("A", LSystem.Rule.B.Diag)` and `LSystem.Rule.New("A")` produce exactly the same output.
 
 ### Adding some randomness
 Up to now our [system](glossary#system) is perfectly static. Whenever you make a certain number of calls to `Build` you will get the exact same results. Let's give us a chance and change that.
@@ -76,13 +76,3 @@ Up to now our [system](glossary#system) is perfectly static. Whenever you make a
 ```lua
 todo
 ```
-
-## Default Rules
-LSystem supplies as set of build functions that perform actions that are commonly needed. These functions are kept in the `LSystem.Rule.B' namespace (table).
-
-### Diag
-Logs diagnostic infos using [minetest.log](http://dev.minetest.net/minetest.log).
-For full details have a look at the functions source.
-
-### Move
-Adds `dir` to `pos` in the local [state](glossary#state) passed to the rule functions as the `state` field in the `info` parameter.
