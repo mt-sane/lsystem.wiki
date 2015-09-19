@@ -95,7 +95,7 @@ sys:Build()
 ```
 `LSystem.New(` is called with a third parameter, the [seed](glossary#seed). That value sets the random number [seed](glossary#seed) for the [system](glossary#system). If ommited the [system](glossary#system) will produce different results every time it is generated anew.
 
-[Rule](glossary#rule) 'B' is now `(AAAC)S`. It makes use of [parameters](parameters). You can pass parameters to [rules](glossary#rule) if you prefix the [rule's](glossary#rule) key wth a set of characters enclosed in parenthesis. [Rule](glossary#rule) 'B' here sets the paramter for 'S' to `AAAC`.
+[Rule](glossary#rule) 'B' is now `(AAAC)S`. It makes use of [parameters](internal#axiom-parameters). [Rule](glossary#rule) 'B' here sets the [paramter](internal#axiom-parameters) for 'S' to `AAAC`.
 
 [Rule](glossary#rule) 'C' = `[(a)TA]` introduces the internal [rules](glossary#rule) push '[' and pop ']'. Using '[' will store the current local [state](glossary#state) on a stack. ']' restores that [state](glossary#state). In this example the values `pos` and `dir` will be saved and restored.  
 So what 'C' does is
