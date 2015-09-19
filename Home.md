@@ -1,10 +1,11 @@
 # LSystem
 This is a [l-system](https://en.wikipedia.org/wiki/L-system) library (a mod) for [minetest](http://www.minetest.net/).
 
-LSystem consists out of the three objects [system](#system), [rules](#rule) and [states](#state). These objects are used to build the [l-system's](https://en.wikipedia.org/wiki/L-system) generations.
+LSystem consists out of the three objects [system](#system), [rules](#rule) and [states](#state). These objects are used to build the [l-system's](https://en.wikipedia.org/wiki/L-system) [generations](#generation).
 
 ## How to use
 
+### Algae
 Let's start with the classical [algae](https://en.wikipedia.org/wiki/L-system#Example_1:_Algae).
 ```lua
 local sys = LSystem.New("A")
