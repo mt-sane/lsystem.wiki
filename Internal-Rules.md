@@ -23,3 +23,12 @@ A(dog)A|A|nil|
  |A|'dog'|A(cat)A(cat)
 ((dog\\))AB|A|'(dog)'|
  |B|nil|A(cat)B
+
+# Stack
+LSystem has an internal stack. It is used to store a [local state](glossary#state) and can be accessed with the internal push '[' an pop ']' rules.
+
+## Push
+Stores the [local state](glossary#state) on the stack.
+
+## Pop
+Restores the [local state](glossary#state) from the stack.
