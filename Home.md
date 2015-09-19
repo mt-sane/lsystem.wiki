@@ -71,7 +71,7 @@ The rules now use their [build function](#build-function) paramter to `New`.
 [Rule](#rule) 'B' uses the default function [Diag](#diag) to produce the logged information. Note that [Move](#move) also produces a diag output. That is because all default function call [Diag](#diag) before actually doing their work. Also note that all [rules](#rule) that are created without an explicit [build function](#build-function) will also call [Diag](#diag). So `LSystem.Rule.New("A", LSystem.Rule.B.Diag)` and `LSystem.Rule.New("A")` produce exactly the same output.
 
 ### Adding some randomness
-Up to now our [system](#system) is perfectly static. Whenever you make a certain number of calles to `Build` you will get the exact same results. Let's give us a chance and change that.
+Up to now our [system](#system) is perfectly static. Whenever you make a certain number of calls to `Build` you will get the exact same results. Let's give us a chance and change that.
 
 ```lua
 todo
