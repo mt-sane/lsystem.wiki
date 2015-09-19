@@ -71,7 +71,7 @@ The rules now use their [build function](glossary#build-function) paramter to `N
 [Rule](glossary#rule) 'B' uses the default function [Diag](default-rule-functions#diag) to produce the logged information. Note that [Move](default-rule-functions#move) also produces a diag output. That is because all default function call [Diag](default-rule-functions#diag) before actually doing their work. Also note that all [rules](glossary#rule) that are created without an explicit [build function](glossary#build-function) will also call [Diag](default-rule-functions#diag). So `LSystem.Rule.New("A", LSystem.Rule.B.Diag)` and `LSystem.Rule.New("A")` produce exactly the same output.
 
 ### Adding some randomness
-Up to now our [system](glossary#system) is perfectly static. Whenever you make a certain number of calls to `Build` you will get the exact same results. Let's give us a chance and change that.
+Up to now our [system](glossary#system) is perfectly static. Whenever you make a certain number of calls to `Build` you will get the exact same results. Let's give ourselves a chance and change that.
 
 ```lua
 local sys = LSystem.New(
