@@ -1,1 +1,1 @@
-[[Link|glossary#system]] [link](glossary#system)
+[[Link|glossary#system]] [link](glossary#rule)
