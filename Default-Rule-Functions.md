@@ -63,3 +63,6 @@ local sys = LSystem.New(
 
 # Move
 Adds `dir` to `pos` in the local [state](glossary#state) passed to the [rule's](glossary#rule) [build function](glossary#build-function) as the `state` field in the `info` parameter.
+
+# Select
+todo doc
