@@ -95,7 +95,8 @@ sys:Build()
 
 [Rule](glossary#rule) 'B' is now `(AAAC)S`. It makes use of [parameters](internal-rules#axiom-parameters). [Rule](glossary#rule) 'B' here sets the [paramter](internal-rules#axiom-parameters) for 'S' to `AAAC`.
 
-[Rule](glossary#rule) 'C' = `[(a)TA]` introduces the internal rules [push](internal-rules#push) '[' and [pop](internal-rules#pop) ']'. Using '[' will store the current [local state](glossary#state) on a stack. ']' restores that [state](glossary#state). In this example the values `pos` and `dir` will be saved and restored.  
+[Rule](glossary#rule) 'C' = `[(a)TA]` introduces the internal rules [push](internal-rules#push) '[' and [pop](internal-rules#pop) ']'. Using '[' will store the current [local state](glossary#local-state) on a stack. ']' restores that [state](glossary#local-state). In this example the values `pos` and `dir` will be saved and restored.  
+
 So what 'C' does is
 * Store `pos` and `dir` on the stack
 * Call 'T' with [parameter](internal-rules#axiom-parameters) 'w', which will turn the direction 90° to the left.
