@@ -65,8 +65,8 @@ The local [state](glossary#state) has a `pos` and a `dir` field. `pos` is the cu
 Both fields are used by [Move](default-rule-functions#move). That function simply adds `dir` to `pos`. 
 
 The rules now use their [build function](glossary#build-function) paramter to `New`.  
-[Rule](glossary#rule) 'A' uses the default function [Move](default-rule-functions#move) to advance `pos` every time the character 'A' is met in the current [axiom](glossary#axiom).  
-[Rule](glossary#rule) 'B' uses the default function [Diag](default-rule-functions#diag) to produce the logged information. Note that [Move](default-rule-functions#move) also produces a diag output. That is because all default function call [Diag](default-rule-functions#diag) before actually doing their work. Also note that all [rules](glossary#rule) that are created without an explicit [build function](glossary#build-function) will also call [Diag](default-rule-functions#diag). So `LSystem.Rule.New("A", LSystem.Rule.B.Diag)` and `LSystem.Rule.New("A")` produce exactly the same output.
+[Rule](glossary#rule) 'A' uses [Move](default-rule-functions#move) to advance `pos` every time the character 'A' is met in the current [axiom](glossary#axiom).  
+[Rule](glossary#rule) 'B' uses [Diag](default-rule-functions#diag) to produce the logged information. Note that [Move](default-rule-functions#move) also produces a diagnostic output. That is because all [default functions](default-rule-functions) call [Diag](default-rule-functions#diag) before actually doing their work. Also note that all [rules](glossary#rule) that are created without an explicit [build function](glossary#build-function) will also call [Diag](default-rule-functions#diag). So `LSystem.Rule.New("A", LSystem.Rule.B.Diag)` and `LSystem.Rule.New("A")` produce exactly the same output.
 
 ### Adding some randomness
 Up to now our [system](glossary#system) is perfectly static. Whenever you make a certain number of calls to `Build` you will get the exact same results. Let's give ourselves a chance and change that.
