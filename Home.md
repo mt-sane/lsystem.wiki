@@ -103,7 +103,7 @@ So what 'C' does is
 * Call 'A'
 * Restore `pos` and `dir`
 
-[Rule](glossary#rule) 'S' uses selects one characters from it's [parameter](internal-rules#axiom-parameters) as [axiom](glossary#axiom).  
+[Rule](glossary#rule) 'S' uses [Select](default-rule-functions#select) to select one characters from it's [parameter](internal-rules#axiom-parameters) as [axiom](glossary#axiom).  
 By default [parameter](internal-rules#axiom-parameters) are consumed by the [rules](glossary#rule). So the parameter `AAAC` that is passed to 'S' by 'B' gets eaten and will not show up in the next [generation](glossary#generation). 'S' itself has a blank [axiom](glossary#generation) ([axiom](glossary#generation) is set to "") so the resulting [axiom](glossary#generation) for the whole term '(AAAC)S' will be one character. That character is chosen randomly by the default function [Select](default-rule-functions#select).
 
 [Rule](glossary#rule) 'T' uses default [Turn](default-rule-functions#select) to turn the direction. 
