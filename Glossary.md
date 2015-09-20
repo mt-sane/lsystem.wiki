@@ -18,7 +18,7 @@ The rules define how the current [generation](#generation) is to be transformed 
 ## State
 The state carries the information that the [rules](#rule) can use to make their decisions.
 
-There are two kinds of state a global and a local. Global in that context means that this state is kept from [generation](#generation) to [generation](#generation) while the local state is reset to it's initial values.
+There are two kinds of state. A global and a local. Global in that context means that this state is kept from [generation](#generation) to [generation](#generation) while the local state is reset to it's initial values with each [generation](#generation).
 
 ## System
 The system is the center piece which contains the other parts. It is used to build the [l-system](https://en.wikipedia.org/wiki/L-system)'s generations. [Generations](#generation) are essentially [axioms](#axiom) that are generated out of the [axiom](#axiom) of a previous [generation](#generation) using [rules](#rule).
