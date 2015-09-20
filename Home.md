@@ -104,9 +104,9 @@ So what 'C' does is
 * Restore `pos` and `dir`
 
 [Rule](glossary#rule) 'S' uses [Select](default-rule-functions#select) to select one characters from it's [parameter](internal-rules#axiom-parameters) as [axiom](glossary#axiom).  
-By default [parameter](internal-rules#axiom-parameters) are consumed by the [rules](glossary#rule). So the parameter `AAAC` that is passed to 'S' by 'B' gets eaten and will not show up in the next [generation](glossary#generation). 'S' itself has a blank [axiom](glossary#generation) ([axiom](glossary#generation) is set to "") so the resulting [axiom](glossary#generation) for the whole term '(AAAC)S' will be one character. That character is chosen randomly by the default function [Select](default-rule-functions#select).
+By default [parameter](internal-rules#axiom-parameters) are consumed by the [rules](glossary#rule). So the parameter `AAAC` that is passed to 'S' by 'B' gets eaten and will not show up in the next [generation](glossary#generation). 'S' itself has a blank [axiom](glossary#generation) ([axiom](glossary#generation) is set to "") so the resulting [axiom](glossary#generation) for the whole term '(AAAC)S' will be one character. That character is chosen randomly by [Select](default-rule-functions#select).
 
-[Rule](glossary#rule) 'T' uses default [Turn](default-rule-functions#select) to turn the direction. 
+[Rule](glossary#rule) 'T' uses [Turn](default-rule-functions#select) to turn the direction. 
 Normally the [parameter](internal-rules#axiom-parameters) `a` that 'C' passes to 'T' would be consumed and leave 'T' without a [parameter](internal-rules#axiom-parameters) for the next [generation](glossary#generation). But 'T''s [axiom](glossary#axiom) starts with an '.' character. This is another (and last) spciality. [Rule](glossary#rule) [axioms](glossary#axiom) starting with '.' indicate that the [Rule](glossary#rule) keeps it's [parameters](internal-rules#axiom-parameters). The '.' character is replaced by the [parameters](internal-rules#axiom-parameters) and will not show up in the next [generation](glossary#generation).
 
 So what does the whole thing do?  
