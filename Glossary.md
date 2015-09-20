@@ -16,7 +16,7 @@ The current [axiom](#axiom) of the [system](#system).
 The rules define how the current [generation](#generation) is to be transformed into the next. In the simplest case that is by replacing the charactes of the old [axiom](#axiom) by the charactes of the rule.
 
 ## Random number generator
-Each [system](#system) has it's own pseudeo random number generator. That generator does not produce genuine random numbers instead it produces a very long sequence of numbers that are spread quite evenly over the generator's number space.  
+Each [system](#system) has it's own pseudo random number generator. That generator does not produce genuine random numbers instead it produces a very long sequence of numbers that are spread quite evenly over the generator's number space.  
 The number sequences are selected by a [seed](#seed) number.
 
 ### Seed
