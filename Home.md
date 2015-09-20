@@ -1,8 +1,6 @@
 # LSystem
 This is a [l-system](https://en.wikipedia.org/wiki/L-system) library (a mod) for [minetest](http://www.minetest.net/).
 
-As well as the LSystem library this page aims at modders. So to understand it you'll need some knowledge about [minetest](http://www.minetest.net/) modding and a bit about the [Lua](http://www.lua.org/manual/5.1/#index) language. Also it might be needed to have a peek at the involved mod sources.
-
 LSystem consists out of the three objects [system](glossary#system), [rules](glossary#rule) and [states](glossary#state). These objects are used to build the [l-system's](https://en.wikipedia.org/wiki/L-system) [generations](glossary#generation).
 
 ## How to use
