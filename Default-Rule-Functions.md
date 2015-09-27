@@ -60,6 +60,14 @@ local sys = LSystem.New(
 	}
 )
 ```
+# SetDir
+This sets the `pos` field in the local [state](glossary#state) to a cardinal direction. 
+
+## Examples 
+With k being the rule key.  
+`(w)k` -> dir = west `{x=-1,y=0,z=0}`  
+`(n)k` -> dir = north `{x=0,y=0,z=1}`  
+`(s)k` -> dir = south `{x=0,y=0,z=-1}`
 
 # Move
 Adds `dir` to `pos` in the local [state](glossary#state) passed to the [rule's](glossary#rule) [build function](glossary#build-function) as the `state` field in the `info` parameter.
