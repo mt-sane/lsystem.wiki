@@ -60,8 +60,39 @@ local sys = LSystem.New(
 	}
 )
 ```
+
+# Move
+Moves the current position into the current direction.
+
+This function changes the `pos` field in the local [state](glossary#state). 
+
+## Examples
+With k being the rule key, and `pos` at the center `{x=0,y=0,z=0}`
+
+Current dir | axiom | resulting 'pos'
+--- | --- | ---
+west | `a` | `{x=-1,y=0,z=0}`
+west | `aaa` | `{x=-3,y=0,z=0}`
+noth | `a` | `{x=0,y=0,z=1}`
+up | `aa` | `{x=0,y=2,z=0}`
+
+# Select
+todo doc
+
 # SetDir
-This sets the `pos` field in the local [state](glossary#state) to a cardinal direction. 
+Sets the current direction to a cardinal.
+
+SetDir sets the `dir` field in the local [state](glossary#state). 
+
+## Parameter
+the parameter selects the cardinal.  
+`n = vector.new( 0, 0, 1) -- north`  
+`s = vector.new( 0, 0,-1) -- south`    
+`e = vector.new( 1, 0, 0) -- east`  
+`w = vector.new(-1, 0, 0) -- west`  
+`u = vector.new( 0, 1, 0) -- up`  
+`d = vector.new( 0,-1, 0) -- down`  
+`c = vector.new( 0, 0, 0) -- center`  
 
 ## Examples 
 With k being the rule key.  
@@ -69,8 +100,26 @@ With k being the rule key.
 `(n)k` -> dir = north `{x=0,y=0,z=1}`  
 `(s)k` -> dir = south `{x=0,y=0,z=-1}`
 
-# Move
-Adds `dir` to `pos` in the local [state](glossary#state) passed to the [rule's](glossary#rule) [build function](glossary#build-function) as the `state` field in the `info` parameter.
+# Turn
+Changes the current direction by 90°.
 
-# Select
-todo doc
+Turn changes the `dir` field in the local [state](glossary#state). 
+
+## Parameter
+The parameter selects the turning direction.  
+Think of the turning direction as the movement keys in computer games.
+
+w = pitch down, s = pitch up  
+a = yaw left, d = yaw   right  
+q = roll left, e = roll  right  
+
+# Examples
+With rule key = 'k'  
+current dir = north. ( `info.state.dir = Lib.Cardinal.C.n` ).
+
+axiom | resulting dir
+--- | ---
+`(a)k` | west - Lib.Cardinal.C.w - `(-1, 0, 0)`
+`(d)k` | down - Lib.Cardinal.C.d - `(0, -1, 0)`
+`(d)k(e)k` | west - Lib.Cardinal.C.w - `(-1, 0, 0)`
+
