@@ -19,15 +19,15 @@ If nil all [rules](glossary#rule) are logged with level 1.
 Log levels:
 #### 0 - Nothing
 
-#### 1 - Action
+#### Value 1 - Action
 Logs the [rule's](glossary#rule) key and the parameters that it's [build function](glossary#build-function) is called with.
 Default rules use `LSystem.Rule.B.Diag` for action log.
 
-#### 2 - Info 
+#### Value 2 - Info 
 Additionally log what the [rule](glossary#rule) does.
 Default [rules](glossary#rule) log when they change info fileds in the [state](glossary#state). If they contain a random component the result will be logged too.
 
-#### 3 - Verbose
+#### Value 3 - Verbose
 Additionally log whatever else is deemed necessary.
 Default [rules](glossary#rule) do not log anything verbose.
 
