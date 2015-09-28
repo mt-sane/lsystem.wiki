@@ -37,15 +37,15 @@
   * [Examples](Default-Rule-Functions#examples-4)
 
 ## Home
-* [Home](home)
+[Home](home)
 
 ## Internal-Rules
-* [Internal-Rules](Internal-Rules)
+[Internal-Rules](Internal-Rules)
 * [Parameters](Internal-Rules#parameters)
 * [Stack](Internal-Rules#stack)
 
 ## Index
-* [Index](Index)
+[Index](Index)
 
 ## Glossary
-* [Glossary](Glossary)
+[Glossary](Glossary)
