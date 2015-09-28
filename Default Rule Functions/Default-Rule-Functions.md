@@ -4,7 +4,31 @@ LSystem supplies as set of basic [build functions](glossary#build-function) that
 Logs diagnostic infos using [minetest.log](http://dev.minetest.net/minetest.log).
 
 ## Parameters
-todo
+
+### info
+The l-system's build information for the [rule](glossary#rule).
+
+The parameter has the following fields:
+
+#### `key`
+The key character that is assigned zu this [rule](glossary#rule).
+
+#### `global`
+The sytems [global state](glossary#state).
+
+#### `state`
+The sytems [local state](glossary#state).
+
+##### `pos`
+This Field is optional.  
+The default functions use this field manage the current position.
+
+##### `dir`
+This Field is optional.  
+The default functions use this field manage the current direction.
+
+### ...
+Other paramters passed to the [rule](glossary#rule)
 
 ## Globals
 Fields used in the [global state](glossary#state).
@@ -16,8 +40,10 @@ All other values will be passed as first parameter to [minetest.log](http://dev.
 ### diagLevels  
 nil or a table of log levels per [rule](glossary#rule) key.
 If nil all [rules](glossary#rule) are logged with level 1.
+
 Log levels:
 #### Value 0 - Nothing
+No log output is generated.
 
 #### Value 1 - Action
 Logs the [rule's](glossary#rule) key and the parameters that it's [build function](glossary#build-function) is called with.
@@ -37,6 +63,8 @@ Other values set the log level for all [rules](glossary#rule) that don not have 
 
 ## Locals
 Fields used in the [local state](glossary#state).
+
+Not used.
 
 ## Examples
 
@@ -71,18 +99,29 @@ local sys = LSystem.New(
 # Move
 Moves the current position into the current direction.
 
-This function changes the `pos` field in the local [state](glossary#state). 
-
 ## Parameters
-todo
+
+### info
+The l-system's build information for the [rule](glossary#rule).  
+See [Diag](Default-Rule-Functions#info) for details.
 
 ## Globals
 Fields used in the [global state](glossary#state).
-todo
+
+Not used.
 
 ## Locals
 Fields used in the [local state](glossary#state).
-todo
+
+### `pos` 
+The current position.
+
+The function simply adds `dir` to `pos`.
+
+### 'dir'
+The current direction.
+
+Used to increment `pos`.
 
 ## Examples
 With k being the rule key, and `pos` at the center `{x=0,y=0,z=0}`
@@ -98,7 +137,11 @@ up | `aa` | `{x=0,y=2,z=0}`
 todo doc
 
 ## Parameters
-todo
+
+### info
+The l-system's build information for the [rule](glossary#rule).  
+See [Diag](Default-Rule-Functions#info) for details.
+
 
 ## Globals
 Fields used in the [global state](glossary#state).
@@ -117,28 +160,46 @@ Sets the current direction to a cardinal.
 SetDir sets the `dir` field in the local [state](glossary#state). 
 
 ## Parameters
-the parameter selects the cardinal.  
-`n = vector.new( 0, 0, 1) -- north`  
-`s = vector.new( 0, 0,-1) -- south`    
-`e = vector.new( 1, 0, 0) -- east`  
-`w = vector.new(-1, 0, 0) -- west`  
-`u = vector.new( 0, 1, 0) -- up`  
-`d = vector.new( 0,-1, 0) -- down`  
-`c = vector.new( 0, 0, 0) -- center`  
+
+### info
+The l-system's build information for the [rule](glossary#rule).  
+See [Diag](Default-Rule-Functions#info) for details.
+
+### cardinal
+This parameter selects the cardinal.  
+If nil this function does nothing.
+
+key | meaning | vector
+--- | --- | ---
+`n` | north | `vector.new( 0, 0, 1)`
+`s` | south | vector.new( 0, 0,-1)`    
+`e` | east | vector.new( 1, 0, 0)`  
+`w` | west | vector.new(-1, 0, 0)`  
+`u` | up | vector.new( 0, 1, 0)`  
+`d` | down | vector.new( 0,-1, 0)`  
+`c` | center | vector.new( 0, 0, 0)`  
 
 ## Globals
 Fields used in the [global state](glossary#state).
-todo
+
+Not used.
 
 ## Locals
 Fields used in the [local state](glossary#state).
-todo
+
+### `dir`
+The current position.  
+Will be set to the cardinal supplied in the parameter.
 
 ## Examples 
 With k being the rule key.  
-`(w)k` -> dir = west `{x=-1,y=0,z=0}`  
-`(n)k` -> dir = north `{x=0,y=0,z=1}`  
-`(s)k` -> dir = south `{x=0,y=0,z=-1}`
+
+axiom | dir | meaning 
+--- | --- |
+`(w)k` | `{x=-1,y=0,z=0}` | West
+`(n)k` | `{x=0,y=0,z=1}`  | North
+`(s)k` | `{x=0,y=0,z=-1}` | South
+`(u)k` | `{x=0,y=1,z=0}` | Up
 
 # Turn
 Changes the current direction by 90°.
