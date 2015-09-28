@@ -17,7 +17,7 @@ All other values will be passed as first parameter to [minetest.log](http://dev.
 nil or a table of log levels per [rule](glossary#rule) key.
 If nil all [rules](glossary#rule) are logged with level 1.
 Log levels:
-#### 0 - Nothing
+#### Value 0 - Nothing
 
 #### Value 1 - Action
 Logs the [rule's](glossary#rule) key and the parameters that it's [build function](glossary#build-function) is called with.
