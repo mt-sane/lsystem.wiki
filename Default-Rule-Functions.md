@@ -3,8 +3,11 @@ LSystem supplies as set of basic [build functions](glossary#build-function) that
 # Diag
 Logs diagnostic infos using [minetest.log](http://dev.minetest.net/minetest.log).
 
-## Global fileds used by Diag
-Diag uses some fields in the [global state](glossary#state).
+## Parameters
+todo
+
+## Globals
+Fields used in the [global state](glossary#state).
 
 ### diag  
 If nil the function does nothing.
