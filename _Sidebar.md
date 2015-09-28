@@ -1,11 +1,13 @@
-[Home](home)
+## Home
++ [Home](home)
 * [How to use](home#how-to-use)
   * [Algae](home#algae)
   * [Adding some state](home#adding-some-state)
   * [Adding some randomness](home#adding-some-randomness)
   * [Doing someting with it](home#doing-someting-with-it)
 
-[Default Rule Functions](default-rule-functions)
+## Default Rule Functions
+* [Default Rule Functions](default-rule-functions)
 * [Diag](default-rule-functions#diag)
   * [Parameters](default-rule-functions#parameters)
   * [Globals](default-rule-functions#globals)
@@ -42,7 +44,8 @@
   * [Locals](Default-Rule-Functions#locals-4)
   * [Examples](Default-Rule-Functions#examples-4)
 
-[Internal-Rules](Internal-Rules)
+## Internal-Rules
+* [Internal-Rules](Internal-Rules)
 * [Parameters](Internal-Rules#parameters)
   * [Examples](Internal-Rules#examples)
 * [Stack](Internal-Rules#stack)
@@ -50,4 +53,5 @@
   * [Pop](Internal-Rules#pop)
   * [Examples](Internal-Rules#examples-1)
 
-[Glossary](Glossary)
+## Glossary
+* [Glossary](Glossary)
