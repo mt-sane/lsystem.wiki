@@ -27,7 +27,7 @@ The default functions use this field manage the current position.
 This Field is optional.  
 The default functions use this field manage the current direction.
 
-### `...
+### `...`
 Other paramters passed to the [rule](glossary#rule)
 
 ## Globals
