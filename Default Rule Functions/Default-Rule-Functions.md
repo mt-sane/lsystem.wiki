@@ -118,7 +118,7 @@ The current position.
 
 The function simply adds `dir` to `pos`.
 
-### 'dir'
+### `dir`
 The current direction.
 
 Used to increment `pos`.
