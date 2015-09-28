@@ -32,3 +32,6 @@ Stores the [local state](glossary#state) on the stack.
 
 ## Pop
 Restores the [local state](glossary#state) from the stack.
+
+## Examples
+todo
