@@ -1,5 +1,5 @@
 ## Home
-* [Home](home)
+[Home](home)
 * [How to use](home#how-to-use)
   * [Algae](home#algae)
   * [Adding some state](home#adding-some-state)

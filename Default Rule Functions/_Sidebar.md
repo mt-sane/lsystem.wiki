@@ -1,6 +1,5 @@
 ## Default Rule Functions
 [Default Rule Functions](default-rule-functions)
-
 * [Diag](default-rule-functions#diag)
   * [Parameters](default-rule-functions#parameters)
   * [Globals](default-rule-functions#globals)
