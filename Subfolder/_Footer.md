@@ -1,0 +1,1 @@
+This wiki page's text, any code on or in it, and any ideas expressed therein are released to the public domain under the Creative Commons CC0 license.
