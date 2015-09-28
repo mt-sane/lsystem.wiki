@@ -35,7 +35,11 @@ Default [rules](glossary#rule) do not log anything verbose.
 If nil the default log level is 1.
 Other values set the log level for all [rules](glossary#rule) that don not have an explicit log level.
 
+## Locals
+Fields used in the [local state](glossary#state).
+
 ## Examples
+
 ### No log
 ```lua
 local sys = LSystem.New("A")
@@ -73,6 +77,11 @@ This function changes the `pos` field in the local [state](glossary#state).
 todo
 
 ## Globals
+Fields used in the [global state](glossary#state).
+todo
+
+## Locals
+Fields used in the [local state](glossary#state).
 todo
 
 ## Examples
@@ -92,6 +101,11 @@ todo doc
 todo
 
 ## Globals
+Fields used in the [global state](glossary#state).
+todo
+
+## Locals
+Fields used in the [local state](glossary#state).
 todo
 
 ## Examples
@@ -113,6 +127,11 @@ the parameter selects the cardinal.
 `c = vector.new( 0, 0, 0) -- center`  
 
 ## Globals
+Fields used in the [global state](glossary#state).
+todo
+
+## Locals
+Fields used in the [local state](glossary#state).
 todo
 
 ## Examples 
@@ -135,6 +154,11 @@ a = yaw left, d = yaw   right
 q = roll left, e = roll  right  
 
 ## Globals
+Fields used in the [global state](glossary#state).
+todo
+
+## Locals
+Fields used in the [local state](glossary#state).
 todo
 
 ## Examples
