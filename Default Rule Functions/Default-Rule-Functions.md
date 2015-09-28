@@ -126,12 +126,12 @@ Used to increment `pos`.
 ## Examples
 With k being the rule key, and `pos` at the center `{x=0,y=0,z=0}`
 
-Current dir | axiom | resulting 'pos'
+Current dir | axiom | resulting `pos`
 --- | --- | ---
-west | `a` | `{x=-1,y=0,z=0}`
-west | `aaa` | `{x=-3,y=0,z=0}`
-noth | `a` | `{x=0,y=0,z=1}`
-up | `aa` | `{x=0,y=2,z=0}`
+west | `k` | `{x=-1,y=0,z=0}`
+west | `kkk` | `{x=-3,y=0,z=0}`
+noth | `k` | `{x=0,y=0,z=1}`
+up | `kk` | `{x=0,y=2,z=0}`
 
 # Select
 todo doc
@@ -172,12 +172,12 @@ If nil this function does nothing.
 key | meaning | vector
 --- | --- | ---
 `n` | north | `vector.new( 0, 0, 1)`
-`s` | south | vector.new( 0, 0,-1)`    
-`e` | east | vector.new( 1, 0, 0)`  
-`w` | west | vector.new(-1, 0, 0)`  
-`u` | up | vector.new( 0, 1, 0)`  
-`d` | down | vector.new( 0,-1, 0)`  
-`c` | center | vector.new( 0, 0, 0)`  
+`s` | south | `vector.new( 0, 0,-1)`    
+`e` | east | `vector.new( 1, 0, 0)`  
+`w` | west | `vector.new(-1, 0, 0)`  
+`u` | up | `vector.new( 0, 1, 0)`  
+`d` | down | `vector.new( 0,-1, 0)`  
+`c` | center | `vector.new( 0, 0, 0)`  
 
 ## Globals
 Fields used in the [global state](glossary#state).
@@ -195,7 +195,7 @@ Will be set to the cardinal supplied in the parameter.
 With k being the rule key.  
 
 axiom | dir | meaning 
---- | --- |
+--- | --- | ---
 `(w)k` | `{x=-1,y=0,z=0}` | West
 `(n)k` | `{x=0,y=0,z=1}`  | North
 `(s)k` | `{x=0,y=0,z=-1}` | South
