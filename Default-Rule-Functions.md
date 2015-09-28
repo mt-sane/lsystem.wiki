@@ -116,7 +116,7 @@ Sets the current direction to a cardinal.
 
 SetDir sets the `dir` field in the local [state](glossary#state). 
 
-## Parametes
+## Parameters
 the parameter selects the cardinal.  
 `n = vector.new( 0, 0, 1) -- north`  
 `s = vector.new( 0, 0,-1) -- south`    
