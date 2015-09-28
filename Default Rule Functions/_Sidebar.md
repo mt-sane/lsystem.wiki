@@ -41,6 +41,11 @@
 
 ## Internal-Rules
 * [Internal-Rules](Internal-Rules)
+* [Parameters](Internal-Rules#parameters)
+* [Stack](Internal-Rules#stack)
+
+## Index
+* [Index](Index)
 
 ## Glossary
 * [Glossary](Glossary)
