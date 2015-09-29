@@ -35,10 +35,12 @@ Global state is kept from [generation](#generation) to [generation](#generation)
 Local state is reset each [generation](#generation).
 
 ### Global state
-Global state information is set in the `LSystem.New` function. It can be accessed and manipulated by the [build functions](#build-function) of the [rules](#rule). 
+Global state information is set in the `LSystem.New` function. It can be read by the [build functions](#build-function) of the [rules](#rule).  
+Global values can also be set but this is rarely uesfull.
 
 ### Local state 
-Local state information is set in the `LSystem.New` function. It can be accessed and manipulated by the [build functions](#build-function) of the [rules](#rule). Each call to `Build` the local state is reset to it's initial values.
+Local state information is set in the `LSystem.New` function. It can be accessed and manipulated by the [build functions](#build-function) of the [rules](#rule).  
+Each call to `Build` the local state is reset to it's initial values.
 
 ## System
 The system is the center piece which contains the other parts. It is used to build the [l-system](https://en.wikipedia.org/wiki/L-system)'s generations. [Generations](#generation) are essentially [axioms](#axiom) that are generated out of the [axiom](#axiom) of a previous [generation](#generation) using [rules](#rule).
